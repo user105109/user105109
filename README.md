@@ -1,5 +1,7 @@
 # Hi, I'm Zouhair 👋
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Full-Stack+Developer;Java+%26+Spring+Boot+Enthusiast;Exploring+AI%2C+Cloud+%26+DevOps)](https://git.io/typing-svg)
+
 **Software Engineering Student @ ENSA Safi | Computer Engineering**
 
 I'm passionate about understanding how technology works, turning ideas into practical projects, and continuously expanding my technical knowledge.
@@ -100,6 +102,10 @@ A university alumni networking platform with academic email verification and adm
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=user105109&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="165" alt="GitHub Statistics" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=user105109&layout=compact&theme=transparent&hide_border=true" height="165" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=user105109&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
 </p>
 
 ---
