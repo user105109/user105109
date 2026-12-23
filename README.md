@@ -11,3 +11,74 @@ I'm also exploring **AI integration, Cloud Computing, and DevOps**, while streng
 I enjoy tackling technical challenges, exploring new technologies, and building reliable, useful software solutions.
 
 **My goal:** To become a versatile software engineer capable of designing, building, and deploying impactful applications.
+
+---
+
+## About Me
+
+- 🎓 Software Engineering student at ENSA Safi, specializing in Computer Engineering.
+- 💻 Focused on backend and full-stack development.
+- ⚙️ Working with Java, Spring Boot, Angular, and relational databases.
+- 🏗️ Studying Microservices Architecture and Software Testing.
+- 🤖 Exploring AI integration, Cloud Computing, and DevOps.
+- 🚀 Interested in software architecture, system design, and building practical applications.
+
+---
+
+## Tech Stack
+
+### Programming Languages
+
+![Languages](https://skillicons.dev/icons?i=java,js,ts,python,php)
+
+### Backend Development
+
+![Backend](https://skillicons.dev/icons?i=spring,laravel,fastapi)
+
+**Concepts:** REST APIs · Microservices Architecture · Authentication & Authorization · Dependency Injection · Layered Architecture
+
+### Frontend Development
+
+![Frontend](https://skillicons.dev/icons?i=angular,vue,html,css,tailwind)
+
+### Databases
+
+![Databases](https://skillicons.dev/icons?i=postgres,mysql,sqlite)
+
+**Also familiar with:** Oracle SQL & PL/SQL.
+
+### Software Testing
+
+**Tools:** JUnit 5 · Mockito · AssertJ
+
+**Practices:** Unit Testing · Integration Testing · Test-Driven Development Fundamentals
+
+### Tools & Platforms
+
+![Tools](https://skillicons.dev/icons?i=git,github,docker,postman,linux)
+
+### AI & Machine Learning
+
+![AI & ML](https://skillicons.dev/icons?i=sklearn,tensorflow)
+
+---
+
+## Featured Projects
+
+### [Logistral GPS Tracking Simulator](https://github.com/user105109/LogistralProject)
+
+A GPS tracking simulation system developed during my internship, featuring location data validation, persistence, and interactive map visualization.
+
+**Technologies:** Python · FastAPI · SQLModel · SQLite · Leaflet
+
+### [DevTracker](https://github.com/user105109/DevTracker)
+
+A full-stack application for tracking technical competencies and managing personal learning progress.
+
+**Technologies:** Java · Spring Boot · Angular · PostgreSQL
+
+### UCA Connect
+
+A university alumni networking platform with academic email verification and administrator approval workflows.
+
+**Technologies:** PHP · MySQL · JavaScript · HTML · Tailwind CSS
