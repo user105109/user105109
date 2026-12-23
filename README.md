@@ -1,103 +1,76 @@
-# Hi, I'm Zouhair 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2F81F7&height=200&section=header&text=Hi%2C%20I'm%20Zouhair&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36" width="100%" alt="Hi, I'm Zouhair" />
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Full-Stack+Developer;Java+%26+Spring+Boot+Enthusiast;Exploring+AI%2C+Cloud+%26+DevOps)](https://git.io/typing-svg)
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Full-Stack+Developer;Java+%26+Spring+Boot+Enthusiast;Exploring+AI%2C+Cloud+%26+DevOps" alt="Software Engineering Student, Full-Stack Developer" />
+  </a>
+</p>
 
-**Software Engineering Student @ ENSA Safi | Computer Engineering**
+<p align="center">
+  <a href="https://www.linkedin.com/in/zouhair-messoudi-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:zouhairmessoudi00@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-I'm passionate about understanding how technology works, turning ideas into practical projects, and continuously expanding my technical knowledge.
-
-My current focus is **Full-Stack Development**, with **Java, Spring Boot, Angular, and relational databases** as my main learning path.
-
-I'm also exploring **AI integration, Cloud Computing, and DevOps**, while strengthening my foundations in software engineering, database design, security, and system design.
-
-I enjoy tackling technical challenges, exploring new technologies, and building reliable, useful software solutions.
-
-**My goal:** To become a versatile software engineer capable of designing, building, and deploying impactful applications.
-
----
-
-## About Me
-
-- 🎓 Software Engineering student at ENSA Safi, specializing in Computer Engineering.
-- 💻 Focused on backend and full-stack development.
-- ⚙️ Working with Java, Spring Boot, Angular, and relational databases.
-- 🏗️ Studying Microservices Architecture and Software Testing.
-- 🤖 Exploring AI integration, Cloud Computing, and DevOps.
-- 🚀 Interested in software architecture, system design, and building practical applications.
+**Software Engineering student at ENSA Safi (Computer Engineering)**, focused on backend and full-stack development with Java, Spring Boot and Angular. My goal is to design, build and deploy impactful applications.
 
 ---
 
-## Tech Stack
-
-### Programming Languages
-
-![Languages](https://skillicons.dev/icons?i=java,js,ts,python,php)
-
-### Backend Development
-
-![Backend](https://skillicons.dev/icons?i=spring,laravel,fastapi)
-
-**Concepts:** REST APIs · Microservices Architecture · Authentication & Authorization · Dependency Injection · Layered Architecture
-
-### Frontend Development
-
-![Frontend](https://skillicons.dev/icons?i=angular,html,css,tailwind)
-
-### Databases
-
-![Databases](https://skillicons.dev/icons?i=postgres,mysql,sqlite)
-
-**Also familiar with:** Mysql & Oracle SQL & PL/SQL.
-
-### Software Testing
-
-**Tools:** JUnit 5 · Mockito · AssertJ
-
-**Practices:** Unit Testing · Integration Testing · Test-Driven Development Fundamentals
-
-### Tools & Platforms
-
-![Tools](https://skillicons.dev/icons?i=git,github,docker,postman,linux)
-
-### AI & Machine Learning
-
-![AI & ML](https://skillicons.dev/icons?i=sklearn,tensorflow)
-
----
-
-## Featured Projects
+## 🚀 Featured Projects
 
 ### [Logistral GPS Tracking Simulator](https://github.com/user105109/LogistralProject)
 
-A GPS tracking simulation system developed during my internship, featuring location data validation, persistence, and interactive map visualization.
+A GPS tracking simulation built during my internship, with location data validation, persistence and interactive map visualization.
 
-**Technologies:** Python · FastAPI · SQLModel · SQLite · Leaflet
+`Python` `FastAPI` `SQLModel` `SQLite` `Leaflet`
+
+<!-- Add a screenshot or GIF of the map here -->
 
 ### [DevTracker](https://github.com/user105109/DevTracker)
 
-A full-stack application for tracking technical competencies and managing personal learning progress.
+A full-stack app for tracking technical competencies and personal learning progress.
 
-**Technologies:** Java · Spring Boot · Angular · PostgreSQL
+`Java` `Spring Boot` `Angular` `PostgreSQL`
+
+<!-- Add a screenshot of the dashboard here -->
 
 ### [UCA Connect](https://github.com/its-pokii/mini-project-BAM)
 
 A university alumni networking platform with academic email verification and administrator approval workflows.
 
-**Technologies:** PHP · MySQL · JavaScript · HTML · Tailwind CSS
+`PHP` `MySQL` `JavaScript` `HTML` `Tailwind CSS`
 
 ---
 
-## Currently Learning
+## 🛠️ Tech Stack
 
-- ☕ Deepening my knowledge of **Java and Spring Boot**, including Spring Security, testing, and microservices.
-- 🅰️ Improving my **Angular and TypeScript** skills, with a focus on application architecture and state management.
-- 🐘 Strengthening my knowledge of **PostgreSQL** and relational database engineering.
-- 🐳 Exploring **Docker, Cloud Computing, and DevOps** fundamentals.
-- 🤖 Exploring **Generative AI, RAG, and LLM integration**.
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | ![Languages](https://skillicons.dev/icons?i=java,js,ts,python,php) |
+| **Backend** | ![Backend](https://skillicons.dev/icons?i=spring,laravel,fastapi) |
+| **Frontend** | ![Frontend](https://skillicons.dev/icons?i=angular,html,css,tailwind) |
+| **Databases** | ![Databases](https://skillicons.dev/icons?i=postgres,mysql,sqlite) |
+| **Tools** | ![Tools](https://skillicons.dev/icons?i=git,github,docker,postman,linux) |
+| **AI / ML** | ![AI and ML](https://skillicons.dev/icons?i=sklearn,tensorflow) |
+
+- **Also familiar with:** Oracle SQL and PL/SQL
+- **Concepts:** REST APIs · Microservices · Authentication & Authorization · Dependency Injection · Layered Architecture
+- **Testing:** JUnit 5 · Mockito · AssertJ · Unit & Integration Testing · TDD fundamentals
 
 ---
 
-## 📊 GitHub Statistics
+## 🌱 Currently Learning
+
+- ☕ **Java & Spring Boot:** Spring Security, testing and microservices
+- 🅰️ **Angular & TypeScript:** application architecture and state management
+- 🐘 **PostgreSQL:** relational database engineering
+- 🐳 **Docker, Cloud & DevOps** fundamentals
+- 🤖 **Generative AI:** RAG and LLM integration
+
+---
+
+## 📊 GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=user105109&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="165" alt="GitHub Statistics" />
@@ -110,17 +83,8 @@ A university alumni networking platform with academic email verification and adm
 
 ---
 
-## Connect With Me
+<p align="center">Always happy to connect with fellow developers, share knowledge and explore new opportunities.</p>
 
-I'm always interested in connecting with fellow developers, discussing technology, sharing knowledge, and exploring new opportunities.
-
-<p align="left">
-  <a href="[Linkdin](https://www.linkedin.com/in/zouhair-messoudi-dev/)">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:zouhairmessoudi00@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2F81F7&height=100&section=footer" width="100%" alt="" />
 </p>
-
-
