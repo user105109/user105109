@@ -105,7 +105,7 @@ A university alumni networking platform with academic email verification and adm
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=user105109&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=user105109&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity Graph" />
 </p>
 
 ---
