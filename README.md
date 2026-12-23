@@ -95,9 +95,12 @@ A university alumni networking platform with academic email verification and adm
 
 ---
 
-## GitHub Statistics
+## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=user105109&show_icons=true&theme=transparent&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=user105109\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github)" height="165" alt="GitHub Statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=user105109&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=user105109\&layout=compact\&theme=transparent\&hide_border=true)" height="165" alt="Most Used Languages" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=user105109&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="165" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=user105109&layout=compact&theme=transparent&hide_border=true" height="165" alt="Most Used Languages" />
+</p>
 
 ---
 
