@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Zouhair 👋
 
-<!--
-**user105109/user105109** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineering Student @ ENSA Safi | Computer Engineering**
 
-Here are some ideas to get you started:
+I'm passionate about understanding how technology works, turning ideas into practical projects, and continuously expanding my technical knowledge.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My current focus is **Full-Stack Development**, with **Java, Spring Boot, Angular, and relational databases** as my main learning path.
+
+I'm also exploring **AI integration, Cloud Computing, and DevOps**, while strengthening my foundations in software engineering, database design, security, and system design.
+
+I enjoy tackling technical challenges, exploring new technologies, and building reliable, useful software solutions.
+
+**My goal:** To become a versatile software engineer capable of designing, building, and deploying impactful applications.
