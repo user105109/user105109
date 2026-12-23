@@ -39,11 +39,11 @@ I enjoy tackling technical challenges, exploring new technologies, and building 
 
 ### Frontend Development
 
-![Frontend](https://skillicons.dev/icons?i=angular,vue,html,css,tailwind)
+![Frontend](https://skillicons.dev/icons?i=angular,html,css,tailwind)
 
 ### Databases
 
-![Databases](https://skillicons.dev/icons?i=postgres,mysql,sqlite)
+![Databases](https://skillicons.dev/icons?i=postgres,mysql,oracle,sqlite)
 
 **Also familiar with:** Mysql & Oracle SQL & PL/SQL.
 
