@@ -15,6 +15,13 @@
 
 **Software Engineering student at ENSA Safi (Computer Engineering)**, focused on backend and full-stack development with Java, Spring Boot and Angular. My goal is to design, build and deploy impactful applications.
 
+<p align="center">
+  <a href="#-featured-projects">Projects</a> ·
+  <a href="#%EF%B8%8F-tech-stack">Tech Stack</a> ·
+  <a href="#-currently-learning">Learning</a> ·
+  <a href="#-github-activity">Activity</a>
+</p>
+
 ---
 
 ## 🚀 Featured Projects
@@ -79,6 +86,13 @@ A university alumni networking platform with academic email verification and adm
 
 <p align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=user105109&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity Graph" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/user105109/user105109/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/user105109/user105109/output/github-snake.svg" width="100%" alt="Snake eating my contribution graph" />
+  </picture>
 </p>
 
 ---
