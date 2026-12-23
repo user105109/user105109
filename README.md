@@ -82,3 +82,36 @@ A full-stack application for tracking technical competencies and managing person
 A university alumni networking platform with academic email verification and administrator approval workflows.
 
 **Technologies:** PHP · MySQL · JavaScript · HTML · Tailwind CSS
+
+---
+
+## Currently Learning
+
+- ☕ Deepening my knowledge of **Java and Spring Boot**, including Spring Security, testing, and microservices.
+- 🅰️ Improving my **Angular and TypeScript** skills, with a focus on application architecture and state management.
+- 🐘 Strengthening my knowledge of **PostgreSQL** and relational database engineering.
+- 🐳 Exploring **Docker, Cloud Computing, and DevOps** fundamentals.
+- 🤖 Exploring **Generative AI, RAG, and LLM integration**.
+
+---
+
+## GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=user105109&show_icons=true&theme=transparent&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=user105109\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github)" height="165" alt="GitHub Statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=user105109&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=user105109\&layout=compact\&theme=transparent\&hide_border=true)" height="165" alt="Most Used Languages" /> \</p>
+
+---
+
+## Connect With Me
+
+I'm always interested in connecting with fellow developers, discussing technology, sharing knowledge, and exploring new opportunities.
+
+<p align="left">
+  <a href="[Linkdin](https://www.linkedin.com/in/zouhair-messoudi-dev/)">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:zouhairmessoudi00@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+
