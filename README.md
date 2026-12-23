@@ -43,7 +43,7 @@ I enjoy tackling technical challenges, exploring new technologies, and building 
 
 ### Databases
 
-![Databases](https://skillicons.dev/icons?i=postgres,mysql,oracle,sqlite)
+![Databases](https://skillicons.dev/icons?i=postgres,mysql,sqlite)
 
 **Also familiar with:** Mysql & Oracle SQL & PL/SQL.
 
