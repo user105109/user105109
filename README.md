@@ -77,7 +77,7 @@ A full-stack application for tracking technical competencies and managing person
 
 **Technologies:** Java · Spring Boot · Angular · PostgreSQL
 
-### UCA Connect
+### [UCA Connect](https://github.com/its-pokii/mini-project-BAM)
 
 A university alumni networking platform with academic email verification and administrator approval workflows.
 
