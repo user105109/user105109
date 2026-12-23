@@ -45,7 +45,7 @@ I enjoy tackling technical challenges, exploring new technologies, and building 
 
 ![Databases](https://skillicons.dev/icons?i=postgres,mysql,sqlite)
 
-**Also familiar with:** Oracle SQL & PL/SQL.
+**Also familiar with:** Mysql & Oracle SQL & PL/SQL.
 
 ### Software Testing
 
