@@ -1,159 +1,90 @@
-<!-- ANIMATED HEADER WAVE (capsule-render) -->
-<div align="center">
-  <img src="https://vercel.app" width="100%" />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2F81F7&height=200&section=header&text=Hi%2C%20I'm%20Zouhair&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36" width="100%" alt="Hi, I'm Zouhair" />
+</p>
 
+<p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://demolab.com" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Full-Stack+Developer;Java+%26+Spring+Boot+Enthusiast;Exploring+AI%2C+Cloud+%26+DevOps" alt="Software Engineering Student, Full-Stack Developer" />
   </a>
+</p>
 
-  <p>
-    <a href="https://www.linkedin.com/in/zouhair-messoudi-dev/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:zouhairmessoudi00@gmail.com">
-      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <img src="https://komarev.com" alt="Profile Views" />
-  </p>
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/zouhair-messoudi-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:zouhairmessoudi00@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+**Software Engineering student at ENSA Safi (Computer Engineering)**, focused on backend and full-stack development with Java, Spring Boot and Angular. My goal is to design, build and deploy impactful applications.
 
 ---
 
-### 👨‍💻 About Me
+## 🚀 Featured Projects
 
-I'm a **4th-year Computer Engineering student at ENSA Safi** focused on designing, building, and deploying reliable full-stack applications. I enjoy turning complex ideas into clean, well-architected software—from relational database modeling and secure REST APIs to responsive frontends and containerized cloud deployments.
+### [Logistral GPS Tracking Simulator](https://github.com/user105109/LogistralProject)
 
-- 🔭 **Currently building:** Full-stack web applications with **Java, Spring Boot, Angular, and PostgreSQL**.
-- 🏗️ **Strengthening foundations in:** Microservices architecture, Spring Security (JWT/OAuth2), system design, and automated testing (**JUnit 5, Mockito, AssertJ**).
-- 🌱 **Currently exploring:** **Docker & CI/CD pipelines**, Cloud Computing, and **Generative AI / LLM integration**.
-- 🎯 **Goal:** Becoming a versatile software engineer capable of shipping scalable, production-grade systems end-to-end.
+A GPS tracking simulation built during my internship, with location data validation, persistence and interactive map visualization.
 
----
+`Python` `FastAPI` `SQLModel` `SQLite` `Leaflet`
 
-### 🛠️ Tech Stack & Engineering Toolkit
+<!-- Add a screenshot or GIF of the map here -->
 
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4 align="center">💻 Programming Languages</h4>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=java,js,ts,python,php" alt="Languages" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4 align="center">⚙️ Backend & Architecture</h4>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=spring,laravel,fastapi" alt="Backend" /><br/>
-        <sub>REST APIs • Microservices • Spring Security • JWT • Layered Architecture</sub>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4 align="center">🎨 Frontend Development</h4>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=angular,html,css,tailwind" alt="Frontend" /><br/>
-        <sub>Standalone Components • Signals • Reactive Forms • Angular Material</sub>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4 align="center">🗄️ Databases & Persistence</h4>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" alt="Databases" /><br/>
-        <sub>Also experienced with <b>Oracle SQL, PL/SQL, Flyway & Hibernate</b></sub>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4 align="center">🐳 DevOps, Testing & Tools</h4>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux" alt="Tools" /><br/>
-        <sub>GitHub Actions CI/CD • Docker Compose • JUnit 5 • Mockito • AssertJ</sub>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4 align="center">🤖 AI & Machine Learning</h4>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=sklearn,tensorflow" alt="AI & ML" /><br/>
-        <sub>Model Training • Data Preprocessing • LLM & RAG Integration</sub>
-      </p>
-    </td>
-  </tr>
-</table>
+### [DevTracker](https://github.com/user105109/DevTracker)
+
+A full-stack app for tracking technical competencies and personal learning progress.
+
+`Java` `Spring Boot` `Angular` `PostgreSQL`
+
+<!-- Add a screenshot of the dashboard here -->
+
+### [UCA Connect](https://github.com/its-pokii/mini-project-BAM)
+
+A university alumni networking platform with academic email verification and administrator approval workflows.
+
+`PHP` `MySQL` `JavaScript` `HTML` `Tailwind CSS`
 
 ---
 
-### 🚀 Featured Projects
+## 🛠️ Tech Stack
 
-<table align="center" width="100%">
-  <tr>
-    <th width="28%" align="left">Project</th>
-    <th width="47%" align="left">Overview & Architecture</th>
-    <th width="25%" align="left">Tech Stack</th>
-  </tr>
-  <tr>
-    <td>
-      <b>📊 DevTracker</b><br/><br/>
-      <a href="https://github.com/user105109/DevTracker"><img src="https://shields.io" alt="Repo" /></a>
-      <a href="https://vercel.app"><img src="https://shields.io" alt="Live" /></a>
-    </td>
-    <td>
-      Cloud-deployed full-stack technical competency tracker with stateless JWT security, Flyway schema migrations, GitHub Actions CI, and multi-stage Docker builds across Vercel, Render, and Aiven.
-    </td>
-    <td>
-      <code>Java 25</code> <code>Spring Boot</code><br/>
-      <code>Angular</code> <code>PostgreSQL</code><br/>
-      <code>Docker</code> <code>GitHub Actions</code>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b>🛰️ Logistral GPS Tracker</b><br/><br/>
-      <a href="https://github.com/user105109/LogistralProject"><img src="https://shields.io" alt="Repo" /></a>
-    </td>
-    <td>
-      Real-time vehicle GPS tracking prototype built during my internship, featuring coordinate validation, live online/offline status detection, route history filtering, and interactive map rendering.
-    </td>
-    <td>
-      <code>Python</code> <code>FastAPI</code><br/>
-      <code>SQLModel</code> <code>SQLite</code><br/>
-      <code>Leaflet.js</code> <code>Tailwind</code>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b>🎓 UCA Connect</b><br/><br/>
-      <a href="https://github.com/its-pokii/mini-project-BAM"><img src="https://shields.io" alt="Repo" /></a>
-    </td>
-    <td>
-      University alumni networking platform built with academic email domain verification, role-based access control, and administrator approval workflows.
-    </td>
-    <td>
-      <code>PHP</code> <code>MySQL</code><br/>
-      <code>JavaScript</code> <code>Tailwind CSS</code>
-    </td>
-  </tr>
-</table>
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | ![Languages](https://skillicons.dev/icons?i=java,js,ts,python,php) |
+| **Backend** | ![Backend](https://skillicons.dev/icons?i=spring,laravel,fastapi) |
+| **Frontend** | ![Frontend](https://skillicons.dev/icons?i=angular,html,css,tailwind) |
+| **Databases** | ![Databases](https://skillicons.dev/icons?i=postgres,mysql,sqlite) |
+| **Tools** | ![Tools](https://skillicons.dev/icons?i=git,github,docker,postman,linux) |
+| **AI / ML** | ![AI and ML](https://skillicons.dev/icons?i=sklearn,tensorflow) |
+
+- **Also familiar with:** Oracle SQL and PL/SQL
+- **Concepts:** REST APIs · Microservices · Authentication & Authorization · Dependency Injection · Layered Architecture
+- **Testing:** JUnit 5 · Mockito · AssertJ · Unit & Integration Testing · TDD fundamentals
 
 ---
 
-### 📈 GitHub Analytics & Activity
+## 🌱 Currently Learning
 
-<div align="center">
-  <img src="https://vercel.app" height="165" alt="GitHub Stats" />
-  <img src="https://vercel.app" height="165" alt="Top Languages" />
-</div>
+- ☕ **Java & Spring Boot:** Spring Security, testing and microservices
+- 🅰️ **Angular & TypeScript:** application architecture and state management
+- 🐘 **PostgreSQL:** relational database engineering
+- 🐳 **Docker, Cloud & DevOps** fundamentals
+- 🤖 **Generative AI:** RAG and LLM integration
 
-<div align="center">
-  <img src="https://demolab.com" alt="GitHub Streak" />
-</div>
+---
 
-<div align="center">
-  <img src="https://vercel.app" width="100%" alt="Contribution Activity Graph" />
-</div>
+## 📊 GitHub Activity
 
-<!-- ANIMATED FOOTER WAVE -->
-<div align="center">
-  <img src="https://vercel.app" width="100%" />
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=user105109&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="165" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=user105109&layout=compact&theme=transparent&hide_border=true" height="165" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=user105109&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity Graph" />
+</p>
+
+---
+
+<p align="center">Always happy to connect with fellow developers, share knowledge and explore new opportunities.</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2F81F7&height=100&section=footer" width="100%" alt="" />
+</p>
